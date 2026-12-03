@@ -1,5 +1,16 @@
 # VahanFlow — Bengaluru Traffic Intelligence & Prediction
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:1D4ED8,70:7C3AED,100:DB2777&height=190&section=header&text=VahanFlow+%E2%80%94+Traffic+Intelligence&fontSize=34&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" alt="VahanFlow — Traffic Intelligence banner" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/aditya25bcy10173-a11y/Traffic-Predictor-project"><img src="https://img.shields.io/github/stars/aditya25bcy10173-a11y/Traffic-Predictor-project?style=for-the-badge&logo=github&label=STARS&color=F59E0B" alt="GitHub stars"></a>
+  <a href="https://github.com/aditya25bcy10173-a11y/Traffic-Predictor-project/fork"><img src="https://img.shields.io/github/forks/aditya25bcy10173-a11y/Traffic-Predictor-project?style=for-the-badge&logo=github&color=0EA5E9" alt="GitHub forks"></a>
+  <a href="https://github.com/aditya25bcy10173-a11y/Traffic-Predictor-project/issues"><img src="https://img.shields.io/github/issues/aditya25bcy10173-a11y/Traffic-Predictor-project?style=for-the-badge&color=8B5CF6" alt="Open issues"></a>
+</p>
+
+
 A Streamlit-based traffic operations dashboard combining traffic prediction, incident planning, model insights, and recommendation workflows for a Bengaluru mobility use case.
 
 <p align="center">
